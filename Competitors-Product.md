@@ -1,5 +1,3 @@
-Here is the corrected categorized table for all the products we discussed, followed by a separate list of open-source projects with their GitHub links.
-
 ### 📋 Products by Category
 
 | Category | Products |
@@ -40,7 +38,3 @@ Here is the corrected categorized table for all the products we discussed, follo
 | **Stoneforge** | `github.com/stoneforge-ai/stoneforge` | Web dashboard and runtime for parallel AI agent orchestration (Apache 2.0). |
 | **Void** | `github.com/voideditor/void` | Open-source Cursor alternative (fork of VS Code); noted as deprecated. |
 | **Plandex** | `github.com/plandex-ai/plandex` | Terminal-based AI coding agent for large, multi-file tasks. |
-
-**Note on OpenClay:** This was a direct competitor in our earlier discussion, but I could not verify a public GitHub repository for it in the search results. It may be closed-source or hosted privately.
-
-If you need the licenses or star counts for any of these open-source projects, I can pull those details as well.
